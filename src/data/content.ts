@@ -17,7 +17,7 @@ export const personalInfo = {
 
   github: "https://github.com/bhavya27092027",
 
-  resume: "/Bhavya_Jain_Software_Engineer_Resume.pdf",
+  resume: "/Bhavya_Jain_Combined_SDE_Tech_AI_ML_Resume.pdf",
 
   location: "Ghaziabad, India",
 
