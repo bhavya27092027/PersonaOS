@@ -148,6 +148,25 @@ export const certifications = [
     skills: ["Cloud Computing"],
   },
 
+  {
+    id: "scics-2026-renewx-ai",
+    name: "Research Paper Presentation – ReNewX AI",
+    issuer: "SCICS-2026 · Chandigarh University",
+    issued: "December 2026",
+    type: "Certificate of Presentation",
+    credentialId: "Paper ID 450",
+    preview: "/certificates/scics-2026-renewx-ai-preview.png",
+    file: "/certificates/scics-2026-renewx-ai.pdf",
+    fileType: "pdf",
+    description: "Successfully presented the research paper titled 'ReNewX AI: An AI-Driven Framework for Industrial Asset Condition Assessment and 5R Decision Support in a Circular Economy' at the International Conference on Sustainable Computing & Intelligent Communication Systems (SCICS-2026), held on 17–18 December 2026. Conference proceedings published by IEEE Computer Society Conference Publishing Services (CPS).",
+    skills: [
+      "Research",
+      "Artificial Intelligence",
+      "Sustainable Computing",
+      "Industrial Asset Assessment"
+    ],
+  },
+
 ];
 
 export const skills = [
