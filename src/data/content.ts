@@ -167,6 +167,28 @@ export const certifications = [
     ],
   },
 
+  {
+    id: "hcltech-nasscom-internship",
+    name: "Java Full Stack Development Internship – BankEase",
+    issuer: "HCLTech · NASSCOM · FutureSkills Prime",
+    issued: "November 2026",
+    type: "Internship Completion",
+    credentialId: "HCL-ABES-06205",
+    preview: "/certificates/hcltech-nasscom-internship-preview.png",
+    file: "/certificates/hcltech-nasscom-internship.pdf",
+    fileType: "pdf",
+    description:
+      "Successfully completed the HCLTech–NASSCOM industry-aligned internship under the HCLTech Career Shaper and FutureSkills Prime initiative in collaboration with ABES Engineering College. Worked on 'BankEase: NextGen Net Banking' under the Java Full Stack Development domain. Internship duration: 02 September 2026 – 15 November 2026. Certificate issued on 23 November 2026.",
+    skills: [
+      "Java",
+      "Full Stack Development",
+      "Software Engineering",
+      "Requirements Analysis",
+      "System Design",
+      "Software Requirements Specification"
+    ],
+  },
+
 ];
 
 export const skills = [
@@ -679,9 +701,30 @@ export const achievements = [
 ];
 
 
+
 export const experience = [
   {
+    id: "intern3",
 
+    title: "Java Full Stack Development Intern",
+
+    company: "HCLTech–NASSCOM (Career Shaper)",
+
+    duration: "Sep 2026 - Nov 2026",
+
+    description:
+      `Successfully completed an industry-aligned internship under the HCLTech Career Shaper and FutureSkills Prime initiative in collaboration with ABES Engineering College. Worked on BankEase: NextGen Net Banking, focusing on Software Requirements Specification (SRS), requirement analysis, system design, and Java Full Stack Development concepts.`,
+
+    technologies: [
+      "Java",
+      "Full Stack Development",
+      "Software Engineering",
+      "Requirement Analysis",
+      "System Design",
+      "SRS"
+    ]
+  },
+  {
     id: "intern1",
 
     title: "Full Stack Developer Intern",
@@ -694,26 +737,16 @@ export const experience = [
       `Developed scalable MERN Stack applications by building reusable React components, REST APIs, JWT authentication modules, MongoDB integrations, and responsive user interfaces while collaborating within Agile development workflows.`,
 
     technologies: [
-
       "React",
-
       "Node.js",
-
       "Express.js",
-
       "MongoDB",
-
       "JWT",
-
       "REST APIs",
-
       "Git"
-
     ]
-
   },
   {
-
     id: "intern2",
 
     title: "Web Developer Intern",
@@ -726,22 +759,14 @@ export const experience = [
       `Designed responsive frontend interfaces, optimized website performance, enhanced UI responsiveness, and collaborated with developers to improve user experience across multiple web applications.`,
 
     technologies: [
-
       "HTML",
-
       "CSS",
-
       "JavaScript",
-
       "React",
-
       "Bootstrap"
-
     ]
-
   },
   {
-
     id: "education",
 
     title: "Bachelor of Technology (Computer Science - AI & ML)",
@@ -754,28 +779,17 @@ export const experience = [
       `Pursuing B.Tech specializing in Artificial Intelligence & Machine Learning with strong focus on Software Engineering, Data Structures & Algorithms, Machine Learning, Database Systems, Operating Systems and Web Technologies.`,
 
     technologies: [
-
       "C++",
-
       "Java",
-
       "Python",
-
       "Machine Learning",
-
       "Data Structures",
-
       "DBMS",
-
       "Operating Systems",
-
       "Software Engineering"
-
     ]
-
   },
   {
-
     id: "research",
 
     title: "Research & Artificial Intelligence",
@@ -788,113 +802,98 @@ export const experience = [
       `Published IEEE research focusing on Early Fusion-Based Multimodal Analysis for Identifying Mental Health Conditions from Social Media Data using Artificial Intelligence and Deep Learning techniques.`,
 
     technologies: [
-
       "Machine Learning",
-
       "Deep Learning",
-
       "Python",
-
       "TensorFlow",
-
       "Research"
-
     ]
-
   }
 ];
 
 export const timeline = [
-
   {
-
     year: "2023",
 
     title: "Started Computer Science Journey",
 
     description:
       "Started B.Tech in Computer Science (AI & ML) at ABES Engineering College while building strong programming fundamentals in C++, Java, and Python."
-
   },
-
   {
-
     year: "2024",
 
     title: "Explored Full Stack Development",
 
     description:
       "Learned HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, and Git while developing multiple web applications and strengthening software engineering fundamentals."
-
   },
-
   {
-
     year: "2025",
 
-    title: "Industry Experience",
+    title: "First Industry Experience",
 
     description:
-      "Completed Web Development Internship at Launched Global and Full Stack Development Internship at Unified Mentors Pvt. Ltd., gaining practical software development experience."
-
+      "Completed a Web Development Internship at Launched Global, gaining practical experience in responsive frontend development, website optimization, and collaborative software development."
   },
-
   {
-
     year: "2025",
 
     title: "Artificial Intelligence Projects",
 
     description:
       "Built DigiVision AI, explored Machine Learning, Deep Learning, Computer Vision, and integrated Artificial Intelligence into practical applications."
-
   },
-
   {
+    year: "2026",
 
+    title: "MERN Stack Industry Experience",
+
+    description:
+      "Completed a Full Stack Development Internship at Unified Mentors Pvt. Ltd., gaining hands-on experience in MERN Stack development, REST APIs, authentication, and database integration."
+  },
+  {
     year: "2026",
 
     title: "Generative AI Development",
 
     description:
-      "Developed PrePilot AI and PersonaOS by combining Full Stack Development with Large Language Models, Prompt Engineering, and modern AI technologies."
-
+      "Developed PrepPilot AI and PersonaOS by combining Full Stack Development with Large Language Models, Prompt Engineering, and modern AI technologies."
   },
-
   {
-
     year: "2026",
 
     title: "IEEE Research Publication",
 
     description:
       "Published research paper in IEEE Conference Proceedings on multimodal AI for identifying mental health conditions from social media data."
-
   },
-
   {
-
     year: "2026",
 
     title: "Competitive Programming",
 
     description:
       "Solved 370+ DSA problems, achieved CodeChef 2★ rating, and continuously strengthened algorithmic thinking through regular coding practice."
-
   },
-
   {
+    year: "2026",
 
+    title: "HCLTech–NASSCOM Internship",
+
+    description:
+      "Successfully completed the HCLTech–NASSCOM industry-aligned internship under HCLTech Career Shaper and FutureSkills Prime. Worked on BankEase: NextGen Net Banking, strengthening knowledge of Java Full Stack Development, Software Requirements Specification, requirement analysis, and system design."
+  },
+  {
     year: "Future",
 
     title: "Software Engineer & AI Engineer",
 
     description:
       "Focused on building scalable AI-powered software products, contributing to impactful engineering teams, and continuously learning cutting-edge technologies."
-
-  },
-
+  }
 ];
+
 
 
 export const aiResponses: Record<string, string> = {
